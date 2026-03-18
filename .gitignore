@@ -1,0 +1,18 @@
+# Runtime data
+.scrapeai/
+
+# Scraped output
+scraped/
+
+# Whatnot exporter (separate project)
+whatnot-orders.js
+_analyze.js
+_analyze_gql.js
+_check_format.js
+_check_headers.js
+_extract_orders_query.js
+_find_orders.js
+*.csv
+
+# Node
+node_modules/
